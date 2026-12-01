@@ -2,6 +2,11 @@
 
 I audited ampliflow.in before applying for the frontend internship. This repo is the fix for the problem that stood out the most.
 
+## Live
+
+Live: https://ampliflow-mobile-auth-redesign.vercel.app/
+Return-URL demo: https://ampliflow-mobile-auth-redesign.vercel.app/?returnUrl=/workflow/new
+
 ## The problem
 
 The marketing site works fine on a phone. The auth flow doesn't.
