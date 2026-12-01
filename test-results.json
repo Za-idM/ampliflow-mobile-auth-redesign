@@ -1,0 +1,211 @@
+[
+  {
+    "viewport": "small-mobile",
+    "page": "auth",
+    "dimensions": {
+      "viewport": 320,
+      "scrollWidth": 320
+    },
+    "errors": [],
+    "undersizedTargets": [],
+    "violations": []
+  },
+  {
+    "viewport": "small-mobile",
+    "page": "otp",
+    "dimensions": {
+      "viewport": 320,
+      "scrollWidth": 320
+    },
+    "errors": [],
+    "undersizedTargets": [],
+    "violations": []
+  },
+  {
+    "viewport": "small-mobile",
+    "page": "workspace",
+    "dimensions": {
+      "viewport": 320,
+      "scrollWidth": 320
+    },
+    "errors": [],
+    "undersizedTargets": [],
+    "violations": []
+  },
+  {
+    "viewport": "small-mobile",
+    "page": "desktop-route",
+    "dimensions": {
+      "viewport": 320,
+      "scrollWidth": 320
+    },
+    "errors": [],
+    "undersizedTargets": [],
+    "violations": []
+  },
+  {
+    "viewport": "mobile",
+    "page": "auth",
+    "dimensions": {
+      "viewport": 390,
+      "scrollWidth": 390
+    },
+    "errors": [],
+    "undersizedTargets": [],
+    "violations": []
+  },
+  {
+    "viewport": "mobile",
+    "page": "otp",
+    "dimensions": {
+      "viewport": 390,
+      "scrollWidth": 390
+    },
+    "errors": [],
+    "undersizedTargets": [],
+    "violations": []
+  },
+  {
+    "viewport": "mobile",
+    "page": "workspace",
+    "dimensions": {
+      "viewport": 390,
+      "scrollWidth": 390
+    },
+    "errors": [],
+    "undersizedTargets": [],
+    "violations": []
+  },
+  {
+    "viewport": "mobile",
+    "page": "desktop-route",
+    "dimensions": {
+      "viewport": 390,
+      "scrollWidth": 390
+    },
+    "errors": [],
+    "undersizedTargets": [],
+    "violations": []
+  },
+  {
+    "viewport": "tablet",
+    "page": "auth",
+    "dimensions": {
+      "viewport": 768,
+      "scrollWidth": 768
+    },
+    "errors": [],
+    "undersizedTargets": [],
+    "violations": []
+  },
+  {
+    "viewport": "tablet",
+    "page": "otp",
+    "dimensions": {
+      "viewport": 768,
+      "scrollWidth": 768
+    },
+    "errors": [],
+    "undersizedTargets": [],
+    "violations": []
+  },
+  {
+    "viewport": "tablet",
+    "page": "workspace",
+    "dimensions": {
+      "viewport": 768,
+      "scrollWidth": 768
+    },
+    "errors": [],
+    "undersizedTargets": [],
+    "violations": []
+  },
+  {
+    "viewport": "tablet",
+    "page": "desktop-route",
+    "dimensions": {
+      "viewport": 768,
+      "scrollWidth": 768
+    },
+    "errors": [],
+    "undersizedTargets": [],
+    "violations": []
+  },
+  {
+    "viewport": "small-desktop",
+    "page": "auth",
+    "dimensions": {
+      "viewport": 1024,
+      "scrollWidth": 1024
+    },
+    "errors": [],
+    "undersizedTargets": [],
+    "violations": []
+  },
+  {
+    "viewport": "small-desktop",
+    "page": "otp",
+    "dimensions": {
+      "viewport": 1024,
+      "scrollWidth": 1024
+    },
+    "errors": [],
+    "undersizedTargets": [],
+    "violations": []
+  },
+  {
+    "viewport": "small-desktop",
+    "page": "workspace",
+    "dimensions": {
+      "viewport": 1024,
+      "scrollWidth": 1024
+    },
+    "errors": [],
+    "undersizedTargets": [],
+    "violations": []
+  },
+  {
+    "viewport": "desktop",
+    "page": "auth",
+    "dimensions": {
+      "viewport": 1440,
+      "scrollWidth": 1440
+    },
+    "errors": [],
+    "undersizedTargets": [],
+    "violations": []
+  },
+  {
+    "viewport": "desktop",
+    "page": "otp",
+    "dimensions": {
+      "viewport": 1440,
+      "scrollWidth": 1440
+    },
+    "errors": [],
+    "undersizedTargets": [],
+    "violations": []
+  },
+  {
+    "viewport": "desktop",
+    "page": "workspace",
+    "dimensions": {
+      "viewport": 1440,
+      "scrollWidth": 1440
+    },
+    "errors": [],
+    "undersizedTargets": [],
+    "violations": []
+  },
+  {
+    "viewport": "return-url-mobile",
+    "page": "desktop-route",
+    "dimensions": {
+      "viewport": 390,
+      "scrollWidth": 390
+    },
+    "errors": [],
+    "undersizedTargets": [],
+    "violations": []
+  }
+]
